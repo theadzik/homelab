@@ -9,7 +9,7 @@
 
 CLUSTER_NAME="homelab-prod"
 CONTROLPLANE_IP="192.168.0.2"
-KUBERNETES_VERSION="1.36.7"
+KUBERNETES_VERSION="1.37.4"
 TALOS_VERSION="v1.14.7"
 
 # The machine config schema `gen config --talos-version` renders against, kept
