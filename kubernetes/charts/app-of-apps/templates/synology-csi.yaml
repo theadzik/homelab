@@ -53,7 +53,8 @@ spec:
           writeBackTarget: "kustomization:/kubernetes/kustomizations/synology-csi"
       images:
         - alias: "synology-csi"
-          imageName: "synology/synology-csi:~1"
+          # 1.3.2+ runs as non-root and drops btrfs-progs, which our iSCSI volumes need.
+          imageName: "synology/synology-csi:1.3.1"
           commonUpdateSettings:
             updateStrategy: "semver"
             allowTags: "regexp:^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
