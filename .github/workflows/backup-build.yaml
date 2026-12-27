@@ -21,7 +21,7 @@ jobs:
     with:
       tag-prefix: "vw-backup-"
   backup-build-push:
-    uses: theadzik/github-workflows/.github/workflows/build-and-push.yaml@fe4b50e00556e7cae1d1057048a2cc337b9a1404 # v4.1.2
+    uses: theadzik/github-workflows/.github/workflows/build-and-push.yaml@cd12f09f8398e5bbd76bb127182e6a0451a7b72c # v4.1.3
     needs: get-tag
     permissions:
       contents: read
